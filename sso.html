@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录页面</title>
+</head>
+<body>
+  <h1>登录页面</h1>
+  <form action="/protect" method="get">
+    <label for="username">
+      用户名: <input type="text" id="username" name="username" required>
+    </label>
+    <label for="password">
+      密码: <input type="password" id="password" name="password" required>
+    </label>
+    <label for="appId"><input type="hidden" name="appId" id="appId"></label>
+    <button type="submit">登录</button>
+  </form>
+</body>
+<script>
+  const appId = location.search.split('=')[1]
+  document.getElementById('appId').value = appId
+</script>
+</html>
